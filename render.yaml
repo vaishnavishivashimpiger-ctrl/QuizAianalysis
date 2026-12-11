@@ -1,0 +1,33 @@
+services:
+  - type: web
+    name: pdf2quiz-ai-backend
+    runtime: node
+    rootDir: backend
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: 10000
+      - key: MONGODB_URI
+        sync: false
+      - key: JWT_SECRET
+        generateValue: true
+      - key: AI_API_KEY
+        sync: false
+      - key: AI_PROVIDER
+        value: auto
+      - key: ALLOW_LOCAL_AI_FALLBACK
+        value: "false"
+      - key: CLIENT_URL
+        sync: false
+      - key: MAX_PDF_SIZE_MB
+        value: "15"
+      - key: CLOUDINARY_CLOUD_NAME
+        sync: false
+      - key: CLOUDINARY_API_KEY
+        sync: false
+      - key: CLOUDINARY_API_SECRET
+        sync: false
