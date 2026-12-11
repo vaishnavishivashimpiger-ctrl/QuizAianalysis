@@ -22,7 +22,7 @@ services:
       - key: ALLOW_LOCAL_AI_FALLBACK
         value: "false"
       - key: CLIENT_URL
-        sync: false
+        value: https://quizanalysis-i8q0u9q2v-ygtvffty.vercel.app
       - key: MAX_PDF_SIZE_MB
         value: "15"
       - key: CLOUDINARY_CLOUD_NAME
